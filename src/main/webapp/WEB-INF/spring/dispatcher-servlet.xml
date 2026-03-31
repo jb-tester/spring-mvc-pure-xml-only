@@ -12,7 +12,7 @@
     </bean>
     <!-- service bean: -->
     <bean id="beanFromServletConfig" class="com.mytests.spring.mvc.pureXmlConfiguration.Bean2">
-        <property name="message" value="bean from dispatcher-servlet config"/>
+        <property name="message" value="${message2}"/>
     </bean>
     <!-- controllers: -->
     <bean class="com.mytests.spring.mvc.pureXmlConfiguration.Controller1" id="controllerWithDependencies">
